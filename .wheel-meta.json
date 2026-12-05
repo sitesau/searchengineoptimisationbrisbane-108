@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1100,
+  "structure": "umbrella",
+  "slug": "searchengineoptimisationbrisbane-108",
+  "project": "seo-services-brisbane-quotes-explained-346f9dd64bcc379776ba2384",
+  "parent_t1_ref": "searchengineoptimisationbrisbane-153",
+  "node_role": "feeder",
+  "money_target": "searchengineoptimisationbrisbane.com.au",
+  "primary_kw": "seo services brisbane quotes explained",
+  "intended_url": "http://seo-services-brisbane-quotes-explained-346f9dd64bcc379776ba2384.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "tier": "T2",
+  "writeback_nonce": "b45ab3d4f8f26c30",
+  "links": [
+    {
+      "target_url": "https://sites-e470-2.web.app/seo-services-brisbane-myths-e4173e01e3acf6860351e342a7af3b1002f/",
+      "anchor": "https://sites-e470-2.web.app/seo-services-brisbane-myths-e4173e01e3acf6860351e342a7af3b1002f/",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "url"
+    }
+  ]
+}
